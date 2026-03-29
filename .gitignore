@@ -1,0 +1,38 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+Theatre__Management_CinemaDB/venv/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Databases and local runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+log.txt
+instance/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Windows downloaded-file metadata streams copied into repo
+*Zone.Identifier*
